@@ -1,0 +1,11 @@
+C:\Users\AHMAD\source\repos\part50\AssemblyTwo\bin\Debug\net10.0\AssemblyTwo.deps.json
+C:\Users\AHMAD\source\repos\part50\AssemblyTwo\bin\Debug\net10.0\AssemblyTwo.dll
+C:\Users\AHMAD\source\repos\part50\AssemblyTwo\bin\Debug\net10.0\AssemblyTwo.pdb
+C:\Users\AHMAD\source\repos\part50\AssemblyTwo\obj\Debug\net10.0\AssemblyTwo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\AHMAD\source\repos\part50\AssemblyTwo\obj\Debug\net10.0\AssemblyTwo.AssemblyInfoInputs.cache
+C:\Users\AHMAD\source\repos\part50\AssemblyTwo\obj\Debug\net10.0\AssemblyTwo.AssemblyInfo.cs
+C:\Users\AHMAD\source\repos\part50\AssemblyTwo\obj\Debug\net10.0\AssemblyTwo.csproj.CoreCompileInputs.cache
+C:\Users\AHMAD\source\repos\part50\AssemblyTwo\obj\Debug\net10.0\AssemblyTwo.dll
+C:\Users\AHMAD\source\repos\part50\AssemblyTwo\obj\Debug\net10.0\refint\AssemblyTwo.dll
+C:\Users\AHMAD\source\repos\part50\AssemblyTwo\obj\Debug\net10.0\AssemblyTwo.pdb
+C:\Users\AHMAD\source\repos\part50\AssemblyTwo\obj\Debug\net10.0\ref\AssemblyTwo.dll

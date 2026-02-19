@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "part40-exception-handling/1.0.0": {
+        "runtime": {
+          "part40-exception-handling.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "part40-exception-handling/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

@@ -1,0 +1,14 @@
+C:\Users\AHMAD\source\repos\part41-inner-exceptions\part41-inner-exceptions\bin\Debug\net10.0\part41-inner-exceptions.exe
+C:\Users\AHMAD\source\repos\part41-inner-exceptions\part41-inner-exceptions\bin\Debug\net10.0\part41-inner-exceptions.deps.json
+C:\Users\AHMAD\source\repos\part41-inner-exceptions\part41-inner-exceptions\bin\Debug\net10.0\part41-inner-exceptions.runtimeconfig.json
+C:\Users\AHMAD\source\repos\part41-inner-exceptions\part41-inner-exceptions\bin\Debug\net10.0\part41-inner-exceptions.dll
+C:\Users\AHMAD\source\repos\part41-inner-exceptions\part41-inner-exceptions\bin\Debug\net10.0\part41-inner-exceptions.pdb
+C:\Users\AHMAD\source\repos\part41-inner-exceptions\part41-inner-exceptions\obj\Debug\net10.0\part41-inner-exceptions.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\AHMAD\source\repos\part41-inner-exceptions\part41-inner-exceptions\obj\Debug\net10.0\part41-inner-exceptions.AssemblyInfoInputs.cache
+C:\Users\AHMAD\source\repos\part41-inner-exceptions\part41-inner-exceptions\obj\Debug\net10.0\part41-inner-exceptions.AssemblyInfo.cs
+C:\Users\AHMAD\source\repos\part41-inner-exceptions\part41-inner-exceptions\obj\Debug\net10.0\part41-inner-exceptions.csproj.CoreCompileInputs.cache
+C:\Users\AHMAD\source\repos\part41-inner-exceptions\part41-inner-exceptions\obj\Debug\net10.0\part41-inner-exceptions.dll
+C:\Users\AHMAD\source\repos\part41-inner-exceptions\part41-inner-exceptions\obj\Debug\net10.0\refint\part41-inner-exceptions.dll
+C:\Users\AHMAD\source\repos\part41-inner-exceptions\part41-inner-exceptions\obj\Debug\net10.0\part41-inner-exceptions.pdb
+C:\Users\AHMAD\source\repos\part41-inner-exceptions\part41-inner-exceptions\obj\Debug\net10.0\part41-inner-exceptions.genruntimeconfig.cache
+C:\Users\AHMAD\source\repos\part41-inner-exceptions\part41-inner-exceptions\obj\Debug\net10.0\ref\part41-inner-exceptions.dll

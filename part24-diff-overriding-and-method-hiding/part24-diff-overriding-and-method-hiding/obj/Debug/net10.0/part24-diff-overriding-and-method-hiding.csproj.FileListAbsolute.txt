@@ -1,0 +1,14 @@
+C:\Users\AHMAD\source\repos\part24-diff-overriding-and-method-hiding\part24-diff-overriding-and-method-hiding\bin\Debug\net10.0\part24-diff-overriding-and-method-hiding.exe
+C:\Users\AHMAD\source\repos\part24-diff-overriding-and-method-hiding\part24-diff-overriding-and-method-hiding\bin\Debug\net10.0\part24-diff-overriding-and-method-hiding.deps.json
+C:\Users\AHMAD\source\repos\part24-diff-overriding-and-method-hiding\part24-diff-overriding-and-method-hiding\bin\Debug\net10.0\part24-diff-overriding-and-method-hiding.runtimeconfig.json
+C:\Users\AHMAD\source\repos\part24-diff-overriding-and-method-hiding\part24-diff-overriding-and-method-hiding\bin\Debug\net10.0\part24-diff-overriding-and-method-hiding.dll
+C:\Users\AHMAD\source\repos\part24-diff-overriding-and-method-hiding\part24-diff-overriding-and-method-hiding\bin\Debug\net10.0\part24-diff-overriding-and-method-hiding.pdb
+C:\Users\AHMAD\source\repos\part24-diff-overriding-and-method-hiding\part24-diff-overriding-and-method-hiding\obj\Debug\net10.0\part24-diff-overriding-and-method-hiding.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\AHMAD\source\repos\part24-diff-overriding-and-method-hiding\part24-diff-overriding-and-method-hiding\obj\Debug\net10.0\part24-diff-overriding-and-method-hiding.AssemblyInfoInputs.cache
+C:\Users\AHMAD\source\repos\part24-diff-overriding-and-method-hiding\part24-diff-overriding-and-method-hiding\obj\Debug\net10.0\part24-diff-overriding-and-method-hiding.AssemblyInfo.cs
+C:\Users\AHMAD\source\repos\part24-diff-overriding-and-method-hiding\part24-diff-overriding-and-method-hiding\obj\Debug\net10.0\part24-diff-overriding-and-method-hiding.csproj.CoreCompileInputs.cache
+C:\Users\AHMAD\source\repos\part24-diff-overriding-and-method-hiding\part24-diff-overriding-and-method-hiding\obj\Debug\net10.0\part24-diff-overriding-and-method-hiding.dll
+C:\Users\AHMAD\source\repos\part24-diff-overriding-and-method-hiding\part24-diff-overriding-and-method-hiding\obj\Debug\net10.0\refint\part24-diff-overriding-and-method-hiding.dll
+C:\Users\AHMAD\source\repos\part24-diff-overriding-and-method-hiding\part24-diff-overriding-and-method-hiding\obj\Debug\net10.0\part24-diff-overriding-and-method-hiding.pdb
+C:\Users\AHMAD\source\repos\part24-diff-overriding-and-method-hiding\part24-diff-overriding-and-method-hiding\obj\Debug\net10.0\part24-diff-overriding-and-method-hiding.genruntimeconfig.cache
+C:\Users\AHMAD\source\repos\part24-diff-overriding-and-method-hiding\part24-diff-overriding-and-method-hiding\obj\Debug\net10.0\ref\part24-diff-overriding-and-method-hiding.dll

@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "part21-inheritance/1.0.0": {
+        "runtime": {
+          "part21-inheritance.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "part21-inheritance/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

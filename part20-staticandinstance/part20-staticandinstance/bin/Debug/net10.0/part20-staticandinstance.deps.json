@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "part20-staticandinstance/1.0.0": {
+        "runtime": {
+          "part20-staticandinstance.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "part20-staticandinstance/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

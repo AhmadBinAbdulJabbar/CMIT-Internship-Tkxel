@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="AssemblyOne/AssemblyOne.csproj" />
+  <Project Path="AssemblyTwo/AssemblyTwo.csproj" />
+  <Project Path="part50/part50.csproj" />
+</Solution>

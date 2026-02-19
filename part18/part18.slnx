@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="../ProjectA.TeamA/ProjectA.TeamA.csproj" Id="0465a060-811d-4de9-99ee-05c9034b8491" />
+  <Project Path="../ProjectA.TeamB/ProjectA.TeamB.csproj" Id="a024ae97-cea8-4309-80c2-17bdeaa11733" />
+  <Project Path="part18.csproj" />
+</Solution>

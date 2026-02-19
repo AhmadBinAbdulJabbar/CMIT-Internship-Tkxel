@@ -1,0 +1,14 @@
+C:\Users\AHMAD\source\repos\part38-delegates-usages\part38-delegates-usages\obj\Debug\net10.0\part38-delegates-usages.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\AHMAD\source\repos\part38-delegates-usages\part38-delegates-usages\obj\Debug\net10.0\part38-delegates-usages.AssemblyInfoInputs.cache
+C:\Users\AHMAD\source\repos\part38-delegates-usages\part38-delegates-usages\obj\Debug\net10.0\part38-delegates-usages.AssemblyInfo.cs
+C:\Users\AHMAD\source\repos\part38-delegates-usages\part38-delegates-usages\obj\Debug\net10.0\part38-delegates-usages.csproj.CoreCompileInputs.cache
+C:\Users\AHMAD\source\repos\part38-delegates-usages\part38-delegates-usages\bin\Debug\net10.0\part38-delegates-usages.exe
+C:\Users\AHMAD\source\repos\part38-delegates-usages\part38-delegates-usages\bin\Debug\net10.0\part38-delegates-usages.deps.json
+C:\Users\AHMAD\source\repos\part38-delegates-usages\part38-delegates-usages\bin\Debug\net10.0\part38-delegates-usages.runtimeconfig.json
+C:\Users\AHMAD\source\repos\part38-delegates-usages\part38-delegates-usages\bin\Debug\net10.0\part38-delegates-usages.dll
+C:\Users\AHMAD\source\repos\part38-delegates-usages\part38-delegates-usages\bin\Debug\net10.0\part38-delegates-usages.pdb
+C:\Users\AHMAD\source\repos\part38-delegates-usages\part38-delegates-usages\obj\Debug\net10.0\part38-delegates-usages.dll
+C:\Users\AHMAD\source\repos\part38-delegates-usages\part38-delegates-usages\obj\Debug\net10.0\refint\part38-delegates-usages.dll
+C:\Users\AHMAD\source\repos\part38-delegates-usages\part38-delegates-usages\obj\Debug\net10.0\part38-delegates-usages.pdb
+C:\Users\AHMAD\source\repos\part38-delegates-usages\part38-delegates-usages\obj\Debug\net10.0\part38-delegates-usages.genruntimeconfig.cache
+C:\Users\AHMAD\source\repos\part38-delegates-usages\part38-delegates-usages\obj\Debug\net10.0\ref\part38-delegates-usages.dll

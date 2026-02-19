@@ -1,0 +1,69 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\AHMAD\\source\\repos\\part18\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{60DC133B-49FA-7901-4FBC-AD541C3C8DBA}|part18.csproj|c:\\users\\ahmad\\source\\repos\\part18\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{60DC133B-49FA-7901-4FBC-AD541C3C8DBA}|part18.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0465A060-811D-4DE9-99EE-05C9034B8491}|..\\ProjectA.TeamA\\ProjectA.TeamA.csproj|c:\\users\\ahmad\\source\\repos\\projecta.teama\\classa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A024AE97-CEA8-4309-80C2-17BDEAA11733}|..\\ProjectA.TeamB\\ProjectA.TeamB.csproj|c:\\users\\ahmad\\source\\repos\\projecta.teamb\\classa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ClassA.cs",
+              "DocumentMoniker": "C:\\Users\\AHMAD\\source\\repos\\ProjectA.TeamA\\ClassA.cs",
+              "RelativeDocumentMoniker": "..\\ProjectA.TeamA\\ClassA.cs",
+              "ToolTip": "C:\\Users\\AHMAD\\source\\repos\\ProjectA.TeamA\\ClassA.cs",
+              "RelativeToolTip": "..\\ProjectA.TeamA\\ClassA.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T10:45:57.095Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ClassA.cs",
+              "DocumentMoniker": "C:\\Users\\AHMAD\\source\\repos\\ProjectA.TeamB\\ClassA.cs",
+              "RelativeDocumentMoniker": "..\\ProjectA.TeamB\\ClassA.cs",
+              "ToolTip": "C:\\Users\\AHMAD\\source\\repos\\ProjectA.TeamB\\ClassA.cs",
+              "RelativeToolTip": "..\\ProjectA.TeamB\\ClassA.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T10:45:00.959Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\AHMAD\\source\\repos\\part18\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\AHMAD\\source\\repos\\part18\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAACkAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-13T14:06:13.702Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

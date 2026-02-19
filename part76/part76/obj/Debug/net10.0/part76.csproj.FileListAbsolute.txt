@@ -1,0 +1,14 @@
+C:\Users\AHMAD\source\repos\part76\part76\bin\Debug\net10.0\part76.exe
+C:\Users\AHMAD\source\repos\part76\part76\bin\Debug\net10.0\part76.deps.json
+C:\Users\AHMAD\source\repos\part76\part76\bin\Debug\net10.0\part76.runtimeconfig.json
+C:\Users\AHMAD\source\repos\part76\part76\bin\Debug\net10.0\part76.dll
+C:\Users\AHMAD\source\repos\part76\part76\bin\Debug\net10.0\part76.pdb
+C:\Users\AHMAD\source\repos\part76\part76\obj\Debug\net10.0\part76.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\AHMAD\source\repos\part76\part76\obj\Debug\net10.0\part76.AssemblyInfoInputs.cache
+C:\Users\AHMAD\source\repos\part76\part76\obj\Debug\net10.0\part76.AssemblyInfo.cs
+C:\Users\AHMAD\source\repos\part76\part76\obj\Debug\net10.0\part76.csproj.CoreCompileInputs.cache
+C:\Users\AHMAD\source\repos\part76\part76\obj\Debug\net10.0\part76.dll
+C:\Users\AHMAD\source\repos\part76\part76\obj\Debug\net10.0\refint\part76.dll
+C:\Users\AHMAD\source\repos\part76\part76\obj\Debug\net10.0\part76.pdb
+C:\Users\AHMAD\source\repos\part76\part76\obj\Debug\net10.0\part76.genruntimeconfig.cache
+C:\Users\AHMAD\source\repos\part76\part76\obj\Debug\net10.0\ref\part76.dll

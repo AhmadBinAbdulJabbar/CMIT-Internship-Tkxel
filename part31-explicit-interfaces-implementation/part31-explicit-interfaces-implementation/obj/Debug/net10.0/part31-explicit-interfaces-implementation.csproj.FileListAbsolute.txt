@@ -1,0 +1,14 @@
+C:\Users\AHMAD\source\repos\part31-explicit-interfaces-implementation\part31-explicit-interfaces-implementation\bin\Debug\net10.0\part31-explicit-interfaces-implementation.exe
+C:\Users\AHMAD\source\repos\part31-explicit-interfaces-implementation\part31-explicit-interfaces-implementation\bin\Debug\net10.0\part31-explicit-interfaces-implementation.deps.json
+C:\Users\AHMAD\source\repos\part31-explicit-interfaces-implementation\part31-explicit-interfaces-implementation\bin\Debug\net10.0\part31-explicit-interfaces-implementation.runtimeconfig.json
+C:\Users\AHMAD\source\repos\part31-explicit-interfaces-implementation\part31-explicit-interfaces-implementation\bin\Debug\net10.0\part31-explicit-interfaces-implementation.dll
+C:\Users\AHMAD\source\repos\part31-explicit-interfaces-implementation\part31-explicit-interfaces-implementation\bin\Debug\net10.0\part31-explicit-interfaces-implementation.pdb
+C:\Users\AHMAD\source\repos\part31-explicit-interfaces-implementation\part31-explicit-interfaces-implementation\obj\Debug\net10.0\part31-explicit-interfaces-implementation.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\AHMAD\source\repos\part31-explicit-interfaces-implementation\part31-explicit-interfaces-implementation\obj\Debug\net10.0\part31-explicit-interfaces-implementation.AssemblyInfoInputs.cache
+C:\Users\AHMAD\source\repos\part31-explicit-interfaces-implementation\part31-explicit-interfaces-implementation\obj\Debug\net10.0\part31-explicit-interfaces-implementation.AssemblyInfo.cs
+C:\Users\AHMAD\source\repos\part31-explicit-interfaces-implementation\part31-explicit-interfaces-implementation\obj\Debug\net10.0\part31-explicit-interfaces-implementation.csproj.CoreCompileInputs.cache
+C:\Users\AHMAD\source\repos\part31-explicit-interfaces-implementation\part31-explicit-interfaces-implementation\obj\Debug\net10.0\part31-explicit-interfaces-implementation.dll
+C:\Users\AHMAD\source\repos\part31-explicit-interfaces-implementation\part31-explicit-interfaces-implementation\obj\Debug\net10.0\refint\part31-explicit-interfaces-implementation.dll
+C:\Users\AHMAD\source\repos\part31-explicit-interfaces-implementation\part31-explicit-interfaces-implementation\obj\Debug\net10.0\part31-explicit-interfaces-implementation.pdb
+C:\Users\AHMAD\source\repos\part31-explicit-interfaces-implementation\part31-explicit-interfaces-implementation\obj\Debug\net10.0\part31-explicit-interfaces-implementation.genruntimeconfig.cache
+C:\Users\AHMAD\source\repos\part31-explicit-interfaces-implementation\part31-explicit-interfaces-implementation\obj\Debug\net10.0\ref\part31-explicit-interfaces-implementation.dll

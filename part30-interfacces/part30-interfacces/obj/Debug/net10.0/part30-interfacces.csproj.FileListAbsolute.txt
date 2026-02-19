@@ -1,0 +1,14 @@
+C:\Users\AHMAD\source\repos\part30-interfacces\part30-interfacces\bin\Debug\net10.0\part30-interfacces.exe
+C:\Users\AHMAD\source\repos\part30-interfacces\part30-interfacces\bin\Debug\net10.0\part30-interfacces.deps.json
+C:\Users\AHMAD\source\repos\part30-interfacces\part30-interfacces\bin\Debug\net10.0\part30-interfacces.runtimeconfig.json
+C:\Users\AHMAD\source\repos\part30-interfacces\part30-interfacces\bin\Debug\net10.0\part30-interfacces.dll
+C:\Users\AHMAD\source\repos\part30-interfacces\part30-interfacces\bin\Debug\net10.0\part30-interfacces.pdb
+C:\Users\AHMAD\source\repos\part30-interfacces\part30-interfacces\obj\Debug\net10.0\part30-interfacces.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\AHMAD\source\repos\part30-interfacces\part30-interfacces\obj\Debug\net10.0\part30-interfacces.AssemblyInfoInputs.cache
+C:\Users\AHMAD\source\repos\part30-interfacces\part30-interfacces\obj\Debug\net10.0\part30-interfacces.AssemblyInfo.cs
+C:\Users\AHMAD\source\repos\part30-interfacces\part30-interfacces\obj\Debug\net10.0\part30-interfacces.csproj.CoreCompileInputs.cache
+C:\Users\AHMAD\source\repos\part30-interfacces\part30-interfacces\obj\Debug\net10.0\part30-interfacces.dll
+C:\Users\AHMAD\source\repos\part30-interfacces\part30-interfacces\obj\Debug\net10.0\refint\part30-interfacces.dll
+C:\Users\AHMAD\source\repos\part30-interfacces\part30-interfacces\obj\Debug\net10.0\part30-interfacces.pdb
+C:\Users\AHMAD\source\repos\part30-interfacces\part30-interfacces\obj\Debug\net10.0\part30-interfacces.genruntimeconfig.cache
+C:\Users\AHMAD\source\repos\part30-interfacces\part30-interfacces\obj\Debug\net10.0\ref\part30-interfacces.dll

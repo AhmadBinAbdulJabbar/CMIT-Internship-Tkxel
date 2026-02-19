@@ -1,0 +1,14 @@
+C:\Users\AHMAD\source\repos\poly\poly\bin\Debug\net10.0\poly.exe
+C:\Users\AHMAD\source\repos\poly\poly\bin\Debug\net10.0\poly.deps.json
+C:\Users\AHMAD\source\repos\poly\poly\bin\Debug\net10.0\poly.runtimeconfig.json
+C:\Users\AHMAD\source\repos\poly\poly\bin\Debug\net10.0\poly.dll
+C:\Users\AHMAD\source\repos\poly\poly\bin\Debug\net10.0\poly.pdb
+C:\Users\AHMAD\source\repos\poly\poly\obj\Debug\net10.0\poly.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\AHMAD\source\repos\poly\poly\obj\Debug\net10.0\poly.AssemblyInfoInputs.cache
+C:\Users\AHMAD\source\repos\poly\poly\obj\Debug\net10.0\poly.AssemblyInfo.cs
+C:\Users\AHMAD\source\repos\poly\poly\obj\Debug\net10.0\poly.csproj.CoreCompileInputs.cache
+C:\Users\AHMAD\source\repos\poly\poly\obj\Debug\net10.0\poly.dll
+C:\Users\AHMAD\source\repos\poly\poly\obj\Debug\net10.0\refint\poly.dll
+C:\Users\AHMAD\source\repos\poly\poly\obj\Debug\net10.0\poly.pdb
+C:\Users\AHMAD\source\repos\poly\poly\obj\Debug\net10.0\poly.genruntimeconfig.cache
+C:\Users\AHMAD\source\repos\poly\poly\obj\Debug\net10.0\ref\poly.dll

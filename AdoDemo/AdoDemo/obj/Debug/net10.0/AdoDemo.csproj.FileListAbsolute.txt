@@ -1,0 +1,14 @@
+C:\Users\AHMAD\source\repos\AdoDemo\AdoDemo\obj\Debug\net10.0\AdoDemo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\AHMAD\source\repos\AdoDemo\AdoDemo\obj\Debug\net10.0\AdoDemo.AssemblyInfoInputs.cache
+C:\Users\AHMAD\source\repos\AdoDemo\AdoDemo\obj\Debug\net10.0\AdoDemo.AssemblyInfo.cs
+C:\Users\AHMAD\source\repos\AdoDemo\AdoDemo\obj\Debug\net10.0\AdoDemo.csproj.CoreCompileInputs.cache
+C:\Users\AHMAD\source\repos\AdoDemo\AdoDemo\bin\Debug\net10.0\AdoDemo.exe
+C:\Users\AHMAD\source\repos\AdoDemo\AdoDemo\bin\Debug\net10.0\AdoDemo.deps.json
+C:\Users\AHMAD\source\repos\AdoDemo\AdoDemo\bin\Debug\net10.0\AdoDemo.runtimeconfig.json
+C:\Users\AHMAD\source\repos\AdoDemo\AdoDemo\bin\Debug\net10.0\AdoDemo.dll
+C:\Users\AHMAD\source\repos\AdoDemo\AdoDemo\bin\Debug\net10.0\AdoDemo.pdb
+C:\Users\AHMAD\source\repos\AdoDemo\AdoDemo\obj\Debug\net10.0\AdoDemo.dll
+C:\Users\AHMAD\source\repos\AdoDemo\AdoDemo\obj\Debug\net10.0\refint\AdoDemo.dll
+C:\Users\AHMAD\source\repos\AdoDemo\AdoDemo\obj\Debug\net10.0\AdoDemo.pdb
+C:\Users\AHMAD\source\repos\AdoDemo\AdoDemo\obj\Debug\net10.0\AdoDemo.genruntimeconfig.cache
+C:\Users\AHMAD\source\repos\AdoDemo\AdoDemo\obj\Debug\net10.0\ref\AdoDemo.dll

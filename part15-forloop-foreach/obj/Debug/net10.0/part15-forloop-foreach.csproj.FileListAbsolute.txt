@@ -1,0 +1,14 @@
+C:\Users\AHMAD\source\repos\part15-forloop-foreach\obj\Debug\net10.0\part15-forloop-foreach.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\AHMAD\source\repos\part15-forloop-foreach\obj\Debug\net10.0\part15-forloop-foreach.AssemblyInfoInputs.cache
+C:\Users\AHMAD\source\repos\part15-forloop-foreach\obj\Debug\net10.0\part15-forloop-foreach.AssemblyInfo.cs
+C:\Users\AHMAD\source\repos\part15-forloop-foreach\obj\Debug\net10.0\part15-forloop-foreach.csproj.CoreCompileInputs.cache
+C:\Users\AHMAD\source\repos\part15-forloop-foreach\bin\Debug\net10.0\part15-forloop-foreach.exe
+C:\Users\AHMAD\source\repos\part15-forloop-foreach\bin\Debug\net10.0\part15-forloop-foreach.deps.json
+C:\Users\AHMAD\source\repos\part15-forloop-foreach\bin\Debug\net10.0\part15-forloop-foreach.runtimeconfig.json
+C:\Users\AHMAD\source\repos\part15-forloop-foreach\bin\Debug\net10.0\part15-forloop-foreach.dll
+C:\Users\AHMAD\source\repos\part15-forloop-foreach\bin\Debug\net10.0\part15-forloop-foreach.pdb
+C:\Users\AHMAD\source\repos\part15-forloop-foreach\obj\Debug\net10.0\part15-forloop-foreach.dll
+C:\Users\AHMAD\source\repos\part15-forloop-foreach\obj\Debug\net10.0\refint\part15-forloop-foreach.dll
+C:\Users\AHMAD\source\repos\part15-forloop-foreach\obj\Debug\net10.0\part15-forloop-foreach.pdb
+C:\Users\AHMAD\source\repos\part15-forloop-foreach\obj\Debug\net10.0\part15-forloop-foreach.genruntimeconfig.cache
+C:\Users\AHMAD\source\repos\part15-forloop-foreach\obj\Debug\net10.0\ref\part15-forloop-foreach.dll

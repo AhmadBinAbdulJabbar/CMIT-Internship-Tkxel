@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\AHMAD\\source\\repos\\part36-delegates\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{BCE5002F-A62B-4E97-B5D5-F51B18E9E39F}|part36-delegates\\part36-delegates.csproj|c:\\users\\ahmad\\source\\repos\\part36-delegates\\part36-delegates\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BCE5002F-A62B-4E97-B5D5-F51B18E9E39F}|part36-delegates\\part36-delegates.csproj|solutionrelative:part36-delegates\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\AHMAD\\source\\repos\\part36-delegates\\part36-delegates\\Program.cs",
+              "RelativeDocumentMoniker": "part36-delegates\\Program.cs",
+              "ToolTip": "C:\\Users\\AHMAD\\source\\repos\\part36-delegates\\part36-delegates\\Program.cs",
+              "RelativeToolTip": "part36-delegates\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T07:31:18.667Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

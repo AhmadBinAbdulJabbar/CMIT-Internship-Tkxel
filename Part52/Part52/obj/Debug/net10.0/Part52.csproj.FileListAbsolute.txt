@@ -1,0 +1,14 @@
+C:\Users\AHMAD\source\repos\Part52\Part52\bin\Debug\net10.0\Part52.exe
+C:\Users\AHMAD\source\repos\Part52\Part52\bin\Debug\net10.0\Part52.deps.json
+C:\Users\AHMAD\source\repos\Part52\Part52\bin\Debug\net10.0\Part52.runtimeconfig.json
+C:\Users\AHMAD\source\repos\Part52\Part52\bin\Debug\net10.0\Part52.dll
+C:\Users\AHMAD\source\repos\Part52\Part52\bin\Debug\net10.0\Part52.pdb
+C:\Users\AHMAD\source\repos\Part52\Part52\obj\Debug\net10.0\Part52.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\AHMAD\source\repos\Part52\Part52\obj\Debug\net10.0\Part52.AssemblyInfoInputs.cache
+C:\Users\AHMAD\source\repos\Part52\Part52\obj\Debug\net10.0\Part52.AssemblyInfo.cs
+C:\Users\AHMAD\source\repos\Part52\Part52\obj\Debug\net10.0\Part52.csproj.CoreCompileInputs.cache
+C:\Users\AHMAD\source\repos\Part52\Part52\obj\Debug\net10.0\Part52.dll
+C:\Users\AHMAD\source\repos\Part52\Part52\obj\Debug\net10.0\refint\Part52.dll
+C:\Users\AHMAD\source\repos\Part52\Part52\obj\Debug\net10.0\Part52.pdb
+C:\Users\AHMAD\source\repos\Part52\Part52\obj\Debug\net10.0\Part52.genruntimeconfig.cache
+C:\Users\AHMAD\source\repos\Part52\Part52\obj\Debug\net10.0\ref\Part52.dll

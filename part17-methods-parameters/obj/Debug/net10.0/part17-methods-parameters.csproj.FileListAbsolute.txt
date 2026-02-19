@@ -1,0 +1,14 @@
+C:\Users\AHMAD\source\repos\part17-methods-parameters\bin\Debug\net10.0\part17-methods-parameters.exe
+C:\Users\AHMAD\source\repos\part17-methods-parameters\bin\Debug\net10.0\part17-methods-parameters.deps.json
+C:\Users\AHMAD\source\repos\part17-methods-parameters\bin\Debug\net10.0\part17-methods-parameters.runtimeconfig.json
+C:\Users\AHMAD\source\repos\part17-methods-parameters\bin\Debug\net10.0\part17-methods-parameters.dll
+C:\Users\AHMAD\source\repos\part17-methods-parameters\bin\Debug\net10.0\part17-methods-parameters.pdb
+C:\Users\AHMAD\source\repos\part17-methods-parameters\obj\Debug\net10.0\part17-methods-parameters.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\AHMAD\source\repos\part17-methods-parameters\obj\Debug\net10.0\part17-methods-parameters.AssemblyInfoInputs.cache
+C:\Users\AHMAD\source\repos\part17-methods-parameters\obj\Debug\net10.0\part17-methods-parameters.AssemblyInfo.cs
+C:\Users\AHMAD\source\repos\part17-methods-parameters\obj\Debug\net10.0\part17-methods-parameters.csproj.CoreCompileInputs.cache
+C:\Users\AHMAD\source\repos\part17-methods-parameters\obj\Debug\net10.0\part17-methods-parameters.dll
+C:\Users\AHMAD\source\repos\part17-methods-parameters\obj\Debug\net10.0\refint\part17-methods-parameters.dll
+C:\Users\AHMAD\source\repos\part17-methods-parameters\obj\Debug\net10.0\part17-methods-parameters.pdb
+C:\Users\AHMAD\source\repos\part17-methods-parameters\obj\Debug\net10.0\part17-methods-parameters.genruntimeconfig.cache
+C:\Users\AHMAD\source\repos\part17-methods-parameters\obj\Debug\net10.0\ref\part17-methods-parameters.dll

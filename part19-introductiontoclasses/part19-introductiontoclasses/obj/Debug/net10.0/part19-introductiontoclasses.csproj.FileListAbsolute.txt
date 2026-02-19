@@ -1,0 +1,14 @@
+C:\Users\AHMAD\source\repos\part19-introductiontoclasses\part19-introductiontoclasses\bin\Debug\net10.0\part19-introductiontoclasses.exe
+C:\Users\AHMAD\source\repos\part19-introductiontoclasses\part19-introductiontoclasses\bin\Debug\net10.0\part19-introductiontoclasses.deps.json
+C:\Users\AHMAD\source\repos\part19-introductiontoclasses\part19-introductiontoclasses\bin\Debug\net10.0\part19-introductiontoclasses.runtimeconfig.json
+C:\Users\AHMAD\source\repos\part19-introductiontoclasses\part19-introductiontoclasses\bin\Debug\net10.0\part19-introductiontoclasses.dll
+C:\Users\AHMAD\source\repos\part19-introductiontoclasses\part19-introductiontoclasses\bin\Debug\net10.0\part19-introductiontoclasses.pdb
+C:\Users\AHMAD\source\repos\part19-introductiontoclasses\part19-introductiontoclasses\obj\Debug\net10.0\part19-introductiontoclasses.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\AHMAD\source\repos\part19-introductiontoclasses\part19-introductiontoclasses\obj\Debug\net10.0\part19-introductiontoclasses.AssemblyInfoInputs.cache
+C:\Users\AHMAD\source\repos\part19-introductiontoclasses\part19-introductiontoclasses\obj\Debug\net10.0\part19-introductiontoclasses.AssemblyInfo.cs
+C:\Users\AHMAD\source\repos\part19-introductiontoclasses\part19-introductiontoclasses\obj\Debug\net10.0\part19-introductiontoclasses.csproj.CoreCompileInputs.cache
+C:\Users\AHMAD\source\repos\part19-introductiontoclasses\part19-introductiontoclasses\obj\Debug\net10.0\part19-introductiontoclasses.dll
+C:\Users\AHMAD\source\repos\part19-introductiontoclasses\part19-introductiontoclasses\obj\Debug\net10.0\refint\part19-introductiontoclasses.dll
+C:\Users\AHMAD\source\repos\part19-introductiontoclasses\part19-introductiontoclasses\obj\Debug\net10.0\part19-introductiontoclasses.pdb
+C:\Users\AHMAD\source\repos\part19-introductiontoclasses\part19-introductiontoclasses\obj\Debug\net10.0\part19-introductiontoclasses.genruntimeconfig.cache
+C:\Users\AHMAD\source\repos\part19-introductiontoclasses\part19-introductiontoclasses\obj\Debug\net10.0\ref\part19-introductiontoclasses.dll

@@ -1,0 +1,14 @@
+C:\Users\AHMAD\source\repos\part20-staticandinstance\part20-staticandinstance\bin\Debug\net10.0\part20-staticandinstance.exe
+C:\Users\AHMAD\source\repos\part20-staticandinstance\part20-staticandinstance\bin\Debug\net10.0\part20-staticandinstance.deps.json
+C:\Users\AHMAD\source\repos\part20-staticandinstance\part20-staticandinstance\bin\Debug\net10.0\part20-staticandinstance.runtimeconfig.json
+C:\Users\AHMAD\source\repos\part20-staticandinstance\part20-staticandinstance\bin\Debug\net10.0\part20-staticandinstance.dll
+C:\Users\AHMAD\source\repos\part20-staticandinstance\part20-staticandinstance\bin\Debug\net10.0\part20-staticandinstance.pdb
+C:\Users\AHMAD\source\repos\part20-staticandinstance\part20-staticandinstance\obj\Debug\net10.0\part20-staticandinstance.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\AHMAD\source\repos\part20-staticandinstance\part20-staticandinstance\obj\Debug\net10.0\part20-staticandinstance.AssemblyInfoInputs.cache
+C:\Users\AHMAD\source\repos\part20-staticandinstance\part20-staticandinstance\obj\Debug\net10.0\part20-staticandinstance.AssemblyInfo.cs
+C:\Users\AHMAD\source\repos\part20-staticandinstance\part20-staticandinstance\obj\Debug\net10.0\part20-staticandinstance.csproj.CoreCompileInputs.cache
+C:\Users\AHMAD\source\repos\part20-staticandinstance\part20-staticandinstance\obj\Debug\net10.0\part20-staticandinstance.dll
+C:\Users\AHMAD\source\repos\part20-staticandinstance\part20-staticandinstance\obj\Debug\net10.0\refint\part20-staticandinstance.dll
+C:\Users\AHMAD\source\repos\part20-staticandinstance\part20-staticandinstance\obj\Debug\net10.0\part20-staticandinstance.pdb
+C:\Users\AHMAD\source\repos\part20-staticandinstance\part20-staticandinstance\obj\Debug\net10.0\part20-staticandinstance.genruntimeconfig.cache
+C:\Users\AHMAD\source\repos\part20-staticandinstance\part20-staticandinstance\obj\Debug\net10.0\ref\part20-staticandinstance.dll

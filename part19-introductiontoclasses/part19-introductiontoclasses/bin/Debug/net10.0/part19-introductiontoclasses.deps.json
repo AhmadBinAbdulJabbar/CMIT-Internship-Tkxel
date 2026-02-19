@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "part19-introductiontoclasses/1.0.0": {
+        "runtime": {
+          "part19-introductiontoclasses.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "part19-introductiontoclasses/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

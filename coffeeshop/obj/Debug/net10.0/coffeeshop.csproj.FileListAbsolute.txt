@@ -1,0 +1,14 @@
+C:\Users\AHMAD\source\repos\coffeeshop\obj\Debug\net10.0\coffeeshop.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\AHMAD\source\repos\coffeeshop\obj\Debug\net10.0\coffeeshop.AssemblyInfoInputs.cache
+C:\Users\AHMAD\source\repos\coffeeshop\obj\Debug\net10.0\coffeeshop.AssemblyInfo.cs
+C:\Users\AHMAD\source\repos\coffeeshop\obj\Debug\net10.0\coffeeshop.csproj.CoreCompileInputs.cache
+C:\Users\AHMAD\source\repos\coffeeshop\bin\Debug\net10.0\coffeeshop.exe
+C:\Users\AHMAD\source\repos\coffeeshop\bin\Debug\net10.0\coffeeshop.deps.json
+C:\Users\AHMAD\source\repos\coffeeshop\bin\Debug\net10.0\coffeeshop.runtimeconfig.json
+C:\Users\AHMAD\source\repos\coffeeshop\bin\Debug\net10.0\coffeeshop.dll
+C:\Users\AHMAD\source\repos\coffeeshop\bin\Debug\net10.0\coffeeshop.pdb
+C:\Users\AHMAD\source\repos\coffeeshop\obj\Debug\net10.0\coffeeshop.dll
+C:\Users\AHMAD\source\repos\coffeeshop\obj\Debug\net10.0\refint\coffeeshop.dll
+C:\Users\AHMAD\source\repos\coffeeshop\obj\Debug\net10.0\coffeeshop.pdb
+C:\Users\AHMAD\source\repos\coffeeshop\obj\Debug\net10.0\coffeeshop.genruntimeconfig.cache
+C:\Users\AHMAD\source\repos\coffeeshop\obj\Debug\net10.0\ref\coffeeshop.dll

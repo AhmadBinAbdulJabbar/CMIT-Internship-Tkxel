@@ -1,0 +1,11 @@
+C:\Users\AHMAD\source\repos\part50\AssemblyOne\bin\Debug\net10.0\AssemblyOne.deps.json
+C:\Users\AHMAD\source\repos\part50\AssemblyOne\bin\Debug\net10.0\AssemblyOne.dll
+C:\Users\AHMAD\source\repos\part50\AssemblyOne\bin\Debug\net10.0\AssemblyOne.pdb
+C:\Users\AHMAD\source\repos\part50\AssemblyOne\obj\Debug\net10.0\AssemblyOne.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\AHMAD\source\repos\part50\AssemblyOne\obj\Debug\net10.0\AssemblyOne.AssemblyInfoInputs.cache
+C:\Users\AHMAD\source\repos\part50\AssemblyOne\obj\Debug\net10.0\AssemblyOne.AssemblyInfo.cs
+C:\Users\AHMAD\source\repos\part50\AssemblyOne\obj\Debug\net10.0\AssemblyOne.csproj.CoreCompileInputs.cache
+C:\Users\AHMAD\source\repos\part50\AssemblyOne\obj\Debug\net10.0\AssemblyOne.dll
+C:\Users\AHMAD\source\repos\part50\AssemblyOne\obj\Debug\net10.0\refint\AssemblyOne.dll
+C:\Users\AHMAD\source\repos\part50\AssemblyOne\obj\Debug\net10.0\AssemblyOne.pdb
+C:\Users\AHMAD\source\repos\part50\AssemblyOne\obj\Debug\net10.0\ref\AssemblyOne.dll

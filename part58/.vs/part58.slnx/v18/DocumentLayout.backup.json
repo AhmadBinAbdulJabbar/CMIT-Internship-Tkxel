@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\AHMAD\\source\\repos\\part58\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C758D0B6-ABA7-4DA7-B04B-DB4E48F8BFE1}|part58\\part58.csproj|c:\\users\\ahmad\\source\\repos\\part58\\part58\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C758D0B6-ABA7-4DA7-B04B-DB4E48F8BFE1}|part58\\part58.csproj|solutionrelative:part58\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\AHMAD\\source\\repos\\part58\\part58\\Program.cs",
+              "RelativeDocumentMoniker": "part58\\Program.cs",
+              "ToolTip": "C:\\Users\\AHMAD\\source\\repos\\part58\\part58\\Program.cs",
+              "RelativeToolTip": "part58\\Program.cs",
+              "ViewState": "AgIAADgAAAAAAAAAAAA9wE0AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-09T12:07:25.342Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

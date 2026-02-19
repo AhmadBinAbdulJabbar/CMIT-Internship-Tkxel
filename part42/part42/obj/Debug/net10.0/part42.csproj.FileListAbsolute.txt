@@ -1,0 +1,14 @@
+C:\Users\AHMAD\source\repos\part42\part42\bin\Debug\net10.0\part42.exe
+C:\Users\AHMAD\source\repos\part42\part42\bin\Debug\net10.0\part42.deps.json
+C:\Users\AHMAD\source\repos\part42\part42\bin\Debug\net10.0\part42.runtimeconfig.json
+C:\Users\AHMAD\source\repos\part42\part42\bin\Debug\net10.0\part42.dll
+C:\Users\AHMAD\source\repos\part42\part42\bin\Debug\net10.0\part42.pdb
+C:\Users\AHMAD\source\repos\part42\part42\obj\Debug\net10.0\part42.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\AHMAD\source\repos\part42\part42\obj\Debug\net10.0\part42.AssemblyInfoInputs.cache
+C:\Users\AHMAD\source\repos\part42\part42\obj\Debug\net10.0\part42.AssemblyInfo.cs
+C:\Users\AHMAD\source\repos\part42\part42\obj\Debug\net10.0\part42.csproj.CoreCompileInputs.cache
+C:\Users\AHMAD\source\repos\part42\part42\obj\Debug\net10.0\part42.dll
+C:\Users\AHMAD\source\repos\part42\part42\obj\Debug\net10.0\refint\part42.dll
+C:\Users\AHMAD\source\repos\part42\part42\obj\Debug\net10.0\part42.pdb
+C:\Users\AHMAD\source\repos\part42\part42\obj\Debug\net10.0\part42.genruntimeconfig.cache
+C:\Users\AHMAD\source\repos\part42\part42\obj\Debug\net10.0\ref\part42.dll

@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\AHMAD\\source\\repos\\part40-exception-handling\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{90F4BE11-2C0A-D659-AEE5-F76FF8AC7779}|part40-exception-handling\\part40-exception-handling.csproj|c:\\users\\ahmad\\source\\repos\\part40-exception-handling\\part40-exception-handling\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{90F4BE11-2C0A-D659-AEE5-F76FF8AC7779}|part40-exception-handling\\part40-exception-handling.csproj|solutionrelative:part40-exception-handling\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\AHMAD\\source\\repos\\part40-exception-handling\\part40-exception-handling\\Program.cs",
+              "RelativeDocumentMoniker": "part40-exception-handling\\Program.cs",
+              "ToolTip": "C:\\Users\\AHMAD\\source\\repos\\part40-exception-handling\\part40-exception-handling\\Program.cs",
+              "RelativeToolTip": "part40-exception-handling\\Program.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAwA8AAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-26T11:08:58.76Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

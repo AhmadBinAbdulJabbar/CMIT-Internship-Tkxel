@@ -1,0 +1,14 @@
+C:\Users\AHMAD\source\repos\part53\part53\bin\Debug\net10.0\part53.exe
+C:\Users\AHMAD\source\repos\part53\part53\bin\Debug\net10.0\part53.deps.json
+C:\Users\AHMAD\source\repos\part53\part53\bin\Debug\net10.0\part53.runtimeconfig.json
+C:\Users\AHMAD\source\repos\part53\part53\bin\Debug\net10.0\part53.dll
+C:\Users\AHMAD\source\repos\part53\part53\bin\Debug\net10.0\part53.pdb
+C:\Users\AHMAD\source\repos\part53\part53\obj\Debug\net10.0\part53.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\AHMAD\source\repos\part53\part53\obj\Debug\net10.0\part53.AssemblyInfoInputs.cache
+C:\Users\AHMAD\source\repos\part53\part53\obj\Debug\net10.0\part53.AssemblyInfo.cs
+C:\Users\AHMAD\source\repos\part53\part53\obj\Debug\net10.0\part53.csproj.CoreCompileInputs.cache
+C:\Users\AHMAD\source\repos\part53\part53\obj\Debug\net10.0\part53.dll
+C:\Users\AHMAD\source\repos\part53\part53\obj\Debug\net10.0\refint\part53.dll
+C:\Users\AHMAD\source\repos\part53\part53\obj\Debug\net10.0\part53.pdb
+C:\Users\AHMAD\source\repos\part53\part53\obj\Debug\net10.0\part53.genruntimeconfig.cache
+C:\Users\AHMAD\source\repos\part53\part53\obj\Debug\net10.0\ref\part53.dll

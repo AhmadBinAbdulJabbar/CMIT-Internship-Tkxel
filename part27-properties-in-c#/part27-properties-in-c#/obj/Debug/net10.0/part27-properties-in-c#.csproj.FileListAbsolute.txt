@@ -1,0 +1,14 @@
+C:\Users\AHMAD\source\repos\part27-properties-in-c#\part27-properties-in-c#\bin\Debug\net10.0\part27-properties-in-c#.exe
+C:\Users\AHMAD\source\repos\part27-properties-in-c#\part27-properties-in-c#\bin\Debug\net10.0\part27-properties-in-c#.deps.json
+C:\Users\AHMAD\source\repos\part27-properties-in-c#\part27-properties-in-c#\bin\Debug\net10.0\part27-properties-in-c#.runtimeconfig.json
+C:\Users\AHMAD\source\repos\part27-properties-in-c#\part27-properties-in-c#\bin\Debug\net10.0\part27-properties-in-c#.dll
+C:\Users\AHMAD\source\repos\part27-properties-in-c#\part27-properties-in-c#\bin\Debug\net10.0\part27-properties-in-c#.pdb
+C:\Users\AHMAD\source\repos\part27-properties-in-c#\part27-properties-in-c#\obj\Debug\net10.0\part27-properties-in-c#.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\AHMAD\source\repos\part27-properties-in-c#\part27-properties-in-c#\obj\Debug\net10.0\part27-properties-in-c#.AssemblyInfoInputs.cache
+C:\Users\AHMAD\source\repos\part27-properties-in-c#\part27-properties-in-c#\obj\Debug\net10.0\part27-properties-in-c#.AssemblyInfo.cs
+C:\Users\AHMAD\source\repos\part27-properties-in-c#\part27-properties-in-c#\obj\Debug\net10.0\part27-properties-in-c#.csproj.CoreCompileInputs.cache
+C:\Users\AHMAD\source\repos\part27-properties-in-c#\part27-properties-in-c#\obj\Debug\net10.0\part27-properties-in-c#.dll
+C:\Users\AHMAD\source\repos\part27-properties-in-c#\part27-properties-in-c#\obj\Debug\net10.0\refint\part27-properties-in-c#.dll
+C:\Users\AHMAD\source\repos\part27-properties-in-c#\part27-properties-in-c#\obj\Debug\net10.0\part27-properties-in-c#.pdb
+C:\Users\AHMAD\source\repos\part27-properties-in-c#\part27-properties-in-c#\obj\Debug\net10.0\part27-properties-in-c#.genruntimeconfig.cache
+C:\Users\AHMAD\source\repos\part27-properties-in-c#\part27-properties-in-c#\obj\Debug\net10.0\ref\part27-properties-in-c#.dll

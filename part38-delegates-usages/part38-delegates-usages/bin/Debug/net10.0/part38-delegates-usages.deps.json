@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "part38-delegates-usages/1.0.0": {
+        "runtime": {
+          "part38-delegates-usages.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "part38-delegates-usages/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

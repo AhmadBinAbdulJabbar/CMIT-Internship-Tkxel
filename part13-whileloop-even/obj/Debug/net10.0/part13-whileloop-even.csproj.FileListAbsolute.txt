@@ -1,0 +1,14 @@
+C:\Users\AHMAD\source\repos\part13-whileloop-even\bin\Debug\net10.0\part13-whileloop-even.exe
+C:\Users\AHMAD\source\repos\part13-whileloop-even\bin\Debug\net10.0\part13-whileloop-even.deps.json
+C:\Users\AHMAD\source\repos\part13-whileloop-even\bin\Debug\net10.0\part13-whileloop-even.runtimeconfig.json
+C:\Users\AHMAD\source\repos\part13-whileloop-even\bin\Debug\net10.0\part13-whileloop-even.dll
+C:\Users\AHMAD\source\repos\part13-whileloop-even\bin\Debug\net10.0\part13-whileloop-even.pdb
+C:\Users\AHMAD\source\repos\part13-whileloop-even\obj\Debug\net10.0\part13-whileloop-even.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\AHMAD\source\repos\part13-whileloop-even\obj\Debug\net10.0\part13-whileloop-even.AssemblyInfoInputs.cache
+C:\Users\AHMAD\source\repos\part13-whileloop-even\obj\Debug\net10.0\part13-whileloop-even.AssemblyInfo.cs
+C:\Users\AHMAD\source\repos\part13-whileloop-even\obj\Debug\net10.0\part13-whileloop-even.csproj.CoreCompileInputs.cache
+C:\Users\AHMAD\source\repos\part13-whileloop-even\obj\Debug\net10.0\part13-whileloop-even.dll
+C:\Users\AHMAD\source\repos\part13-whileloop-even\obj\Debug\net10.0\refint\part13-whileloop-even.dll
+C:\Users\AHMAD\source\repos\part13-whileloop-even\obj\Debug\net10.0\part13-whileloop-even.pdb
+C:\Users\AHMAD\source\repos\part13-whileloop-even\obj\Debug\net10.0\part13-whileloop-even.genruntimeconfig.cache
+C:\Users\AHMAD\source\repos\part13-whileloop-even\obj\Debug\net10.0\ref\part13-whileloop-even.dll

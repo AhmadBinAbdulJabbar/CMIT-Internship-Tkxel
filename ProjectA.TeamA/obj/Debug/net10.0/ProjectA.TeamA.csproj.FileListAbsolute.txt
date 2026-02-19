@@ -1,0 +1,11 @@
+C:\Users\AHMAD\source\repos\ProjectA.TeamA\bin\Debug\net10.0\ProjectA.TeamA.deps.json
+C:\Users\AHMAD\source\repos\ProjectA.TeamA\bin\Debug\net10.0\ProjectA.TeamA.dll
+C:\Users\AHMAD\source\repos\ProjectA.TeamA\bin\Debug\net10.0\ProjectA.TeamA.pdb
+C:\Users\AHMAD\source\repos\ProjectA.TeamA\obj\Debug\net10.0\ProjectA.TeamA.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\AHMAD\source\repos\ProjectA.TeamA\obj\Debug\net10.0\ProjectA.TeamA.AssemblyInfoInputs.cache
+C:\Users\AHMAD\source\repos\ProjectA.TeamA\obj\Debug\net10.0\ProjectA.TeamA.AssemblyInfo.cs
+C:\Users\AHMAD\source\repos\ProjectA.TeamA\obj\Debug\net10.0\ProjectA.TeamA.csproj.CoreCompileInputs.cache
+C:\Users\AHMAD\source\repos\ProjectA.TeamA\obj\Debug\net10.0\ProjectA.TeamA.dll
+C:\Users\AHMAD\source\repos\ProjectA.TeamA\obj\Debug\net10.0\refint\ProjectA.TeamA.dll
+C:\Users\AHMAD\source\repos\ProjectA.TeamA\obj\Debug\net10.0\ProjectA.TeamA.pdb
+C:\Users\AHMAD\source\repos\ProjectA.TeamA\obj\Debug\net10.0\ref\ProjectA.TeamA.dll

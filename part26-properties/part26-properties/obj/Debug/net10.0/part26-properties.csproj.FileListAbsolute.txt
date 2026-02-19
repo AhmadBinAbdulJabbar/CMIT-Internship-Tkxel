@@ -1,0 +1,14 @@
+C:\Users\AHMAD\source\repos\part26-properties\part26-properties\bin\Debug\net10.0\part26-properties.exe
+C:\Users\AHMAD\source\repos\part26-properties\part26-properties\bin\Debug\net10.0\part26-properties.deps.json
+C:\Users\AHMAD\source\repos\part26-properties\part26-properties\bin\Debug\net10.0\part26-properties.runtimeconfig.json
+C:\Users\AHMAD\source\repos\part26-properties\part26-properties\bin\Debug\net10.0\part26-properties.dll
+C:\Users\AHMAD\source\repos\part26-properties\part26-properties\bin\Debug\net10.0\part26-properties.pdb
+C:\Users\AHMAD\source\repos\part26-properties\part26-properties\obj\Debug\net10.0\part26-properties.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\AHMAD\source\repos\part26-properties\part26-properties\obj\Debug\net10.0\part26-properties.AssemblyInfoInputs.cache
+C:\Users\AHMAD\source\repos\part26-properties\part26-properties\obj\Debug\net10.0\part26-properties.AssemblyInfo.cs
+C:\Users\AHMAD\source\repos\part26-properties\part26-properties\obj\Debug\net10.0\part26-properties.csproj.CoreCompileInputs.cache
+C:\Users\AHMAD\source\repos\part26-properties\part26-properties\obj\Debug\net10.0\part26-properties.dll
+C:\Users\AHMAD\source\repos\part26-properties\part26-properties\obj\Debug\net10.0\refint\part26-properties.dll
+C:\Users\AHMAD\source\repos\part26-properties\part26-properties\obj\Debug\net10.0\part26-properties.pdb
+C:\Users\AHMAD\source\repos\part26-properties\part26-properties\obj\Debug\net10.0\part26-properties.genruntimeconfig.cache
+C:\Users\AHMAD\source\repos\part26-properties\part26-properties\obj\Debug\net10.0\ref\part26-properties.dll

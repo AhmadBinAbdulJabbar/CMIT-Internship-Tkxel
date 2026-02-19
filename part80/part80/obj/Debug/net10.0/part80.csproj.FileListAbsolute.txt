@@ -1,0 +1,14 @@
+C:\Users\AHMAD\source\repos\part80\part80\bin\Debug\net10.0\part80.exe
+C:\Users\AHMAD\source\repos\part80\part80\bin\Debug\net10.0\part80.deps.json
+C:\Users\AHMAD\source\repos\part80\part80\bin\Debug\net10.0\part80.runtimeconfig.json
+C:\Users\AHMAD\source\repos\part80\part80\bin\Debug\net10.0\part80.dll
+C:\Users\AHMAD\source\repos\part80\part80\bin\Debug\net10.0\part80.pdb
+C:\Users\AHMAD\source\repos\part80\part80\obj\Debug\net10.0\part80.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\AHMAD\source\repos\part80\part80\obj\Debug\net10.0\part80.AssemblyInfoInputs.cache
+C:\Users\AHMAD\source\repos\part80\part80\obj\Debug\net10.0\part80.AssemblyInfo.cs
+C:\Users\AHMAD\source\repos\part80\part80\obj\Debug\net10.0\part80.csproj.CoreCompileInputs.cache
+C:\Users\AHMAD\source\repos\part80\part80\obj\Debug\net10.0\part80.dll
+C:\Users\AHMAD\source\repos\part80\part80\obj\Debug\net10.0\refint\part80.dll
+C:\Users\AHMAD\source\repos\part80\part80\obj\Debug\net10.0\part80.pdb
+C:\Users\AHMAD\source\repos\part80\part80\obj\Debug\net10.0\part80.genruntimeconfig.cache
+C:\Users\AHMAD\source\repos\part80\part80\obj\Debug\net10.0\ref\part80.dll
